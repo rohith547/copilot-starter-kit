@@ -2,7 +2,7 @@
 
 import { useState } from 'react'
 
-const GITHUB_REPO = 'https://github.com/yourusername/copilot-starter-kit'
+const GITHUB_REPO = 'https://github.com/rohith547/copilot-starter-kit'
 
 const stats = [
   { number: '79', label: 'Apps Built', suffix: '' },
@@ -57,7 +57,7 @@ const steps = [
     step: '01',
     title: 'Clone or Template',
     description: 'Click "Use this template" on GitHub to create your repo with all the setup files included.',
-    code: 'gh repo create my-app --template yourusername/copilot-starter-kit',
+    code: 'gh repo create my-app --template rohith547/copilot-starter-kit',
   },
   {
     step: '02',
@@ -101,7 +101,7 @@ export default function Home() {
 
   const copyInstall = () => {
     navigator.clipboard.writeText(
-      'mkdir -p .github && curl -o .github/copilot-instructions.md https://raw.githubusercontent.com/yourusername/copilot-starter-kit/main/.github/copilot-instructions.md'
+      'mkdir -p .github && curl -o .github/copilot-instructions.md https://raw.githubusercontent.com/rohith547/copilot-starter-kit/main/.github/copilot-instructions.md'
     )
     setCopied(true)
     setTimeout(() => setCopied(false), 2000)
@@ -353,7 +353,7 @@ export default function Home() {
             rel="noopener noreferrer"
             className="hover:text-white transition-colors"
           >
-            github.com/yourusername/copilot-starter-kit →
+            github.com/rohith547/copilot-starter-kit →
           </a>
         </div>
       </footer>

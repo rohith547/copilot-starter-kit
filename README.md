@@ -2,9 +2,9 @@
 
 > The exact setup I used to ship **79 apps in 2 months** with GitHub Copilot.
 
-[![GitHub Stars](https://img.shields.io/github/stars/yourusername/copilot-starter-kit?style=for-the-badge&color=yellow)](https://github.com/yourusername/copilot-starter-kit/stargazers)
+[![GitHub Stars](https://img.shields.io/github/stars/rohith547/copilot-starter-kit?style=for-the-badge&color=yellow)](https://github.com/rohith547/copilot-starter-kit/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](LICENSE)
-[![Template](https://img.shields.io/badge/GitHub-Template-blue?style=for-the-badge&logo=github)](https://github.com/yourusername/copilot-starter-kit/generate)
+[![Template](https://img.shields.io/badge/GitHub-Template-blue?style=for-the-badge&logo=github)](https://github.com/rohith547/copilot-starter-kit/generate)
 
 ---
 
@@ -45,7 +45,7 @@ Click **"Use this template"** → create your repo → start building.
 **Option 2: Clone directly**
 
 ```bash
-git clone https://github.com/yourusername/copilot-starter-kit.git my-app
+git clone https://github.com/rohith547/copilot-starter-kit.git my-app
 cd my-app
 rm -rf .git && git init
 ```
@@ -55,7 +55,7 @@ rm -rf .git && git init
 ```bash
 mkdir -p .github
 curl -o .github/copilot-instructions.md \
-  https://raw.githubusercontent.com/yourusername/copilot-starter-kit/main/.github/copilot-instructions.md
+  https://raw.githubusercontent.com/rohith547/copilot-starter-kit/main/.github/copilot-instructions.md
 ```
 
 ---
@@ -132,9 +132,9 @@ MIT — use it for anything. Star it if it helps you ship faster. ⭐
 <p align="center">
   <strong>Built in 2 months. Refined across 79 apps. Yours to use free forever.</strong>
   <br><br>
-  <a href="https://github.com/yourusername/copilot-starter-kit/generate">🚀 Use this template</a>
+  <a href="https://github.com/rohith547/copilot-starter-kit/generate">🚀 Use this template</a>
   ·
-  <a href="https://yourusername.github.io/copilot-starter-kit">🌐 Landing page</a>
+  <a href="https://rohith547.github.io/copilot-starter-kit">🌐 Landing page</a>
   ·
   <a href="https://www.linkedin.com/in/yourprofile">💼 LinkedIn</a>
 </p>
