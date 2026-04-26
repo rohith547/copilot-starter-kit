@@ -77,31 +77,8 @@ const steps = [
   },
 ]
 
-const linkedinPost = `I built 50+ apps in 2 months using GitHub Copilot.
-
-Not because I'm a 10x developer.
-Because I had the right setup.
-
-Here's what actually made the difference:
-
-1️⃣ A single instructions file (.github/copilot-instructions.md) that tells Copilot exactly how to write code in your project — error handling, stack rules, no scope creep.
-
-2️⃣ Copy-paste prompts for building, debugging, and reviewing. Not vague. Specific enough that Copilot gives you production-ready output on the first try.
-
-3️⃣ App templates with the right structure pre-configured — Next.js, FastAPI, Telegram bots.
-
-I've open-sourced the whole setup.
-Free to clone. Free to use. Forever.
-
-50+ apps later, I can tell you: the setup matters more than the skill.
-
-👇 GitHub link in comments — star it if this saves you time.
-
-#GitHubCopilot #OpenSource #BuildInPublic #AITools #Developer`
-
 export default function Home() {
   const [copied, setCopied] = useState(false)
-  const [postCopied, setPostCopied] = useState(false)
 
   const copyInstall = () => {
     navigator.clipboard.writeText(
@@ -109,12 +86,6 @@ export default function Home() {
     )
     setCopied(true)
     setTimeout(() => setCopied(false), 2000)
-  }
-
-  const copyPost = () => {
-    navigator.clipboard.writeText(linkedinPost)
-    setPostCopied(true)
-    setTimeout(() => setPostCopied(false), 2000)
   }
 
   return (
@@ -288,37 +259,6 @@ export default function Home() {
             </a>
             {' '}— free to clone, fork, and use.
           </p>
-        </div>
-      </section>
-
-      {/* LinkedIn Post Generator */}
-      <section className="py-24 px-6 bg-white/[0.02] border-y border-white/5">
-        <div className="max-w-3xl mx-auto">
-          <div className="text-center mb-12">
-            <h2 className="text-4xl font-bold mb-4">Your LinkedIn post</h2>
-            <p className="text-[#8b949e] text-lg">
-              Built something with this kit? Here&apos;s a post template. Copy it. Post it. Tag us.
-            </p>
-          </div>
-
-          <div className="gradient-border p-6 relative">
-            <div className="flex items-center gap-3 mb-4 pb-4 border-b border-white/10">
-              <div className="w-10 h-10 rounded-full bg-gradient-to-br from-purple-500 to-blue-500" />
-              <div>
-                <div className="font-semibold text-sm">You</div>
-                <div className="text-[#8b949e] text-xs">Following • Now</div>
-              </div>
-            </div>
-            <pre className="text-sm text-[#e6edf3] whitespace-pre-wrap leading-relaxed font-sans">
-              {linkedinPost}
-            </pre>
-            <button
-              onClick={copyPost}
-              className="mt-6 w-full py-3 rounded-xl bg-purple-600 hover:bg-purple-500 text-white font-semibold transition-all duration-200"
-            >
-              {postCopied ? '✅ Copied to clipboard!' : '📋 Copy this post'}
-            </button>
-          </div>
         </div>
       </section>
 
