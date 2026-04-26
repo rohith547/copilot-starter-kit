@@ -1,6 +1,6 @@
 # 🚀 Copilot Starter Kit
 
-> The exact setup I used to ship **79 apps in 2 months** with GitHub Copilot.
+> The exact setup I used to ship **50+ apps in 2 months** with GitHub Copilot.
 
 [![GitHub Stars](https://img.shields.io/github/stars/rohith547/copilot-starter-kit?style=for-the-badge&color=yellow)](https://github.com/rohith547/copilot-starter-kit/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](LICENSE)
@@ -12,7 +12,7 @@
 
 I started using GitHub Copilot in February 2026.
 
-By April, I had shipped **79 apps**. Finance dashboards. Telegram bots. AI tools. Kids tutors. Real-time market trackers. All free. All open source.
+By April, I had shipped **50+ apps**. Finance dashboards. Telegram bots. AI tools. Kids tutors. Real-time market trackers. All free. All open source.
 
 Not because I'm special. Because I had the right setup.
 
@@ -87,7 +87,7 @@ This one file is responsible for more productivity gains than anything else in t
 | Free Claude Code | Use Claude Code for free via NVIDIA NIM | Python + FastAPI |
 | Personal Agent | Private Telegram personal AI assistant | Python + Docker |
 
-...and 71 more.
+...and many more.
 
 ---
 
@@ -130,7 +130,7 @@ MIT — use it for anything. Star it if it helps you ship faster. ⭐
 ---
 
 <p align="center">
-  <strong>Built in 2 months. Refined across 79 apps. Yours to use free forever.</strong>
+  <strong>Built in 2 months. Refined across 50+ apps. Yours to use free forever.</strong>
   <br><br>
   <a href="https://github.com/rohith547/copilot-starter-kit/generate">🚀 Use this template</a>
   ·

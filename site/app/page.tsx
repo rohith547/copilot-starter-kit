@@ -5,7 +5,7 @@ import { useState } from 'react'
 const GITHUB_REPO = 'https://github.com/rohith547/copilot-starter-kit'
 
 const stats = [
-  { number: '79', label: 'Apps Built', suffix: '' },
+  { number: '50+', label: 'Apps Built', suffix: '' },
   { number: '2', label: 'Months', suffix: '' },
   { number: '1', label: 'Setup File', suffix: '' },
   { number: '∞', label: 'Possible', suffix: '' },
@@ -42,14 +42,18 @@ const kitItems = [
 ]
 
 const apps = [
-  { name: 'CommandCore', desc: 'Telegram-first AI Control Center', emoji: '🤖', stack: 'Node.js + Prisma' },
-  { name: 'Market Pulse', desc: 'Real-time macro + sentiment dashboard', emoji: '📈', stack: 'FastAPI + React' },
-  { name: 'Insider Tracker', desc: 'SEC Form 4 insider trading visualizer', emoji: '🔍', stack: 'React + Vite' },
-  { name: 'InterviewEdge', desc: 'AI mock interview coach', emoji: '🎯', stack: 'Next.js' },
-  { name: 'LinkedIn Pilot', desc: 'AI LinkedIn post automation', emoji: '💼', stack: 'Node.js' },
-  { name: 'Kids ESL Helper', desc: 'Offline AI tutor for kids', emoji: '📚', stack: 'Ollama + Python' },
-  { name: 'Free Claude Code', desc: 'Use Claude Code free via NVIDIA NIM', emoji: '⚡', stack: 'Python + FastAPI' },
-  { name: 'Personal Agent', desc: 'Private Telegram AI assistant', emoji: '🧙', stack: 'Python + Docker' },
+  { name: 'CommandCore', desc: 'Telegram-first AI control center for Raspberry Pi', emoji: '🤖', stack: 'Node.js + Prisma', url: 'https://github.com/rohith547/commandcore' },
+  { name: 'Follow the Money', desc: 'Track politician & executive stock trades', emoji: '💰', stack: 'React + Vite', url: 'https://github.com/rohith547/follow-the-money' },
+  { name: 'Insider Tracker', desc: 'SEC Form 4 insider buying — who\'s buying their own stock?', emoji: '🔍', stack: 'React + Vite', url: 'https://github.com/rohith547/insider-tracker' },
+  { name: 'Macro Pulse', desc: 'World-class macro dashboard with 5 composite health scores', emoji: '📈', stack: 'FastAPI + React', url: 'https://github.com/rohith547/macro-pulse' },
+  { name: 'Market Pulse', desc: 'Macro & crypto market dashboard', emoji: '📊', stack: 'FastAPI + React', url: 'https://github.com/rohith547/market-pulse' },
+  { name: 'Earnings Pulse', desc: 'Earnings calendar, beat/miss tracker', emoji: '📅', stack: 'React + Vite', url: 'https://github.com/rohith547/earnings-pulse' },
+  { name: 'Fed Watch', desc: 'Federal Reserve policy tracker & rate probability', emoji: '🏦', stack: 'React + Vite', url: 'https://github.com/rohith547/fed-watch' },
+  { name: 'GovData AI', desc: 'AI search for US unclaimed property — free money finder', emoji: '🏛️', stack: 'Python + AI', url: 'https://github.com/rohith547/govdata-ai' },
+  { name: 'HabitPilot', desc: 'Habit tracking with streaks & insights', emoji: '✅', stack: 'React + Node.js', url: 'https://github.com/rohith547/habitpilot' },
+  { name: 'Auction Radar', desc: 'Telegram bot hunting baby/infant deals on eBay', emoji: '🔔', stack: 'Node.js + Telegram', url: 'https://github.com/rohith547/auctionradar' },
+  { name: 'Smart Money 13F', desc: 'Track hedge fund 13F filings & big money moves', emoji: '🧠', stack: 'React + Vite', url: 'https://github.com/rohith547/smart-money-13f' },
+  { name: 'Status', desc: 'Uptime monitoring for all projects', emoji: '🟢', stack: 'Shell + GitHub Pages', url: 'https://github.com/rohith547/status' },
 ]
 
 const steps = [
@@ -73,7 +77,7 @@ const steps = [
   },
 ]
 
-const linkedinPost = `I built 79 apps in 2 months using GitHub Copilot.
+const linkedinPost = `I built 50+ apps in 2 months using GitHub Copilot.
 
 Not because I'm a 10x developer.
 Because I had the right setup.
@@ -89,7 +93,7 @@ Here's what actually made the difference:
 I've open-sourced the whole setup.
 Free to clone. Free to use. Forever.
 
-79 apps later, I can tell you: the setup matters more than the skill.
+50+ apps later, I can tell you: the setup matters more than the skill.
 
 👇 GitHub link in comments — star it if this saves you time.
 
@@ -144,7 +148,7 @@ export default function Home() {
           </div>
 
           <h1 className="text-6xl sm:text-8xl font-black tracking-tight mb-6 leading-none">
-            <span className="gradient-text">79 Apps.</span>
+            <span className="gradient-text">50+ Apps.</span>
             <br />
             <span className="text-[#e6edf3]">2 Months.</span>
             <br />
@@ -153,7 +157,7 @@ export default function Home() {
 
           <p className="text-xl text-[#8b949e] max-w-2xl mx-auto mb-12 leading-relaxed">
             The exact GitHub Copilot configuration, prompts, and templates used to ship{' '}
-            <span className="text-[#e6edf3] font-semibold">79 production apps</span> in 2 months.
+            <span className="text-[#e6edf3] font-semibold">50+ production apps</span> in 2 months.
             <br />
             Clone it. Use it. Ship faster.
           </p>
@@ -255,27 +259,34 @@ export default function Home() {
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold mb-4">Built with this kit</h2>
-            <p className="text-[#8b949e] text-lg">A sample of 8 from the 79. All free. All open source.</p>
+            <p className="text-[#8b949e] text-lg">Real apps. All public. All free to clone and use.</p>
           </div>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {apps.map((app) => (
-              <div
+              <a
                 key={app.name}
-                className="p-5 rounded-xl bg-white/[0.03] border border-white/10 hover:border-white/20 hover:bg-white/[0.05] transition-all duration-200"
+                href={app.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-5 rounded-xl bg-white/[0.03] border border-white/10 hover:border-purple-500/40 hover:bg-white/[0.06] transition-all duration-200 group"
               >
                 <div className="text-3xl mb-3">{app.emoji}</div>
-                <h3 className="font-bold mb-1">{app.name}</h3>
+                <h3 className="font-bold mb-1 group-hover:text-purple-300 transition-colors">{app.name}</h3>
                 <p className="text-[#8b949e] text-sm mb-3">{app.desc}</p>
                 <span className="text-xs font-mono text-blue-400 bg-blue-500/10 px-2 py-1 rounded">
                   {app.stack}
                 </span>
-              </div>
+              </a>
             ))}
           </div>
 
           <p className="text-center text-[#8b949e] mt-8 text-sm">
-            + 71 more apps. All built with the same setup.
+            All apps on{' '}
+            <a href="https://github.com/rohith547" target="_blank" rel="noopener noreferrer" className="text-purple-400 hover:underline">
+              github.com/rohith547
+            </a>
+            {' '}— free to clone, fork, and use.
           </p>
         </div>
       </section>
